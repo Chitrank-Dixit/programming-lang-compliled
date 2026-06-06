@@ -1,0 +1,9 @@
+// file: src/lib.rs
+pub mod lexer;
+pub mod parser;
+pub mod ast;
+pub mod sema;
+pub mod typechecker;
+pub mod ir;
+pub mod codegen;
+pub mod diagnostics;
